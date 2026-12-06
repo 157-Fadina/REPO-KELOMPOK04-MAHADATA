@@ -19,12 +19,10 @@ Aplikasi Streamlit untuk mendemonstrasikan hasil klasifikasi transaksi kartu kre
 ```text
 Kelompok04_Dashboard Streamlit/
 ├── app.py
-├── requirements.txt
 ├── README.md
 ├── .gitignore
 ├── .streamlit/
 │   └── config.toml
 └── data/
-    ├── README.md
     └── dashboard_data.zip  
 ```
