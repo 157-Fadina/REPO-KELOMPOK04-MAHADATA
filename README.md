@@ -42,7 +42,17 @@ Alur pemrosesan dirancang secara *end-to-end* dengan memanfaatkan eksekusi *lazy
 - **Cara memperoleh data**: Diunduh melalui skrip `bash scripts/get_data.sh` ke direktori data lokal yang diabaikan oleh `.gitignore`. Berkas data mentah berukuran besar (`~150 MB`) tidak disimpan di dalam repositori Git; repositori hanya menyertakan sampel ringkas pada `data/sample/` untuk pengujian cepat.
 - **Data pribadi**: Ya, dataset berasal dari transaksi kartu kredit riil pemegang kartu Eropa pada September 2013, tetapi seluruh identitas nasabah dan atribut sensitif telah dianonimisasi menggunakan transformasi *Principal Component Analysis* (PCA) menjadi `28` fitur numerik (`V1`–`V28`). Hanya kolom `Time` (selisih detik dari transaksi pertama), `Amount` (nominal transaksi), dan label biner `Class` (`0` = sah, `1` = penipuan) yang dipertahankan dalam bentuk asli.
 
-## 5. Lingkungan dan Versi
+## 5. Dashboard Streamlit
+
+Dashboard hasil implementasi proyek dapat diakses secara publik melalui tautan berikut:
+
+[Buka Dashboard Deteksi Fraud Kartu Kredit – Kelompok 04](https://repo-kelompok04-mahadata-vycnapa2hgse3tdpqpvyfx.streamlit.app/) 
+
+Dashboard ini dikembangkan menggunakan Streamlit untuk menampilkan hasil klasifikasi model Improved Random Forest, meliputi metrik evaluasi, simulasi pengaturan threshold, visualisasi Feature Importance, distribusi probabilitas, confusion matrix, serta Fraud Alert Queue.
+
+Catatan: Dashboard menggunakan hasil prediksi pada data uji yang telah diekspor dari pipeline dan belum merupakan sistem deteksi transaksi secara real-time.
+
+## 6. Lingkungan dan Versi
 
 | Komponen | Versi |
 |----------|-------|
